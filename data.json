@@ -1,0 +1,33 @@
+{
+  "nombre": "Alejandra Rodriguez",
+  "rol": "Estudiante de Ingeniería de Sistemas",
+  "ciudad": "Bogotá, Colombia",
+  "correo": "a.rodriguezn2@uniandes.edu.co",
+  "telefono": "+57 300 555 0199",
+  "resumen": "Persona curiosa, organizada y con interés en desarrollo web, bases de datos y análisis de información.",
+  "habilidades": [
+    "TypeScript",
+    "HTML",
+    "CSS",
+    "SQL",
+    "Trabajo en equipo"
+  ],
+  "proyectos": [
+    {
+      "titulo": "Gestor de tareas universitarias",
+      "descripcion": "Aplicación para registrar entregas, fechas límite y prioridades de cada materia.",
+      "tecnologias": ["TypeScript", "HTML", "CSS"]
+    },
+    {
+      "titulo": "Dashboard de notas",
+      "descripcion": "Página que calcula promedios y muestra el estado académico de un estudiante.",
+      "tecnologias": ["JavaScript", "JSON", "DOM"]
+    }
+  ],
+  "materias": [
+    { "nombre": "Programación Web", "nota": 4.4 },
+    { "nombre": "Bases de Datos", "nota": 4.1 },
+    { "nombre": "Redes", "nota": 3.8 },
+    { "nombre": "Estadística", "nota": 4.0 }
+  ]
+}

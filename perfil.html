@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taller TypeScript - Perfil académico</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <main class="contenedor">
+    <section class="encabezado">
+      <img src="foto.png" alt="Foto de perfil" class="foto-perfil" />
+      <div>
+        <h1 id="nombre">Cargando...</h1>
+        <p id="rol"></p>
+        <p id="ubicacion"></p>
+        <p id="contacto"></p>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="tarjeta">
+        <h2>Resumen</h2>
+        <p id="resumen"></p>
+      </article>
+
+      <article class="tarjeta">
+        <h2>Habilidades</h2>
+        <ul id="habilidades" class="lista-habilidades"></ul>
+      </article>
+
+      <article class="tarjeta">
+        <h2>Proyectos</h2>
+        <div id="proyectos"></div>
+      </article>
+
+      <article class="tarjeta">
+        <h2>Materias y promedio</h2>
+        <div id="materias"></div>
+        <button id="btnPromedio" class="boton">Calcular promedio</button>
+        <div id="resultadoPromedio" class="resultado">Haz clic para ver el promedio.</div>
+      </article>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
